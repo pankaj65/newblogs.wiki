@@ -1,0 +1,12 @@
+<p>CPS is the Click per Second. It is the number of clicks per second/per minute, etc. When you have a macro, it goes off at a certain speed. If it waits for something to happen on your computer screen and then uses your cursor (mouse pointer) to left-click, it is most likely going to click at a rate of about 6 clicks per second.&nbsp;</p>
+
+<p>Click per second (CPS) is the most common unit of measurement used to describe the performance of auto clickers (e.g. software, hardware, and gaming devices). The term is used to describe how many times a mouse button can be clicked in one second by software or device. It is often times the <a href="https://letgossip.com/blogs/view/82" target="_blank">things prevent you from getting clicks</a> and you could lose in a test for auto clickers and can be used to compare the performance of different auto clickers. If your macro is constantly clicking, at a rate of 100 clicks per second, it will usually cause your game to lag.</p>
+
+<h2><strong>Kohi Click Test</strong></h2>
+
+<p>The Kohi click test is a quick way to check how fast you can click a mouse and is a great way to show off how good your mouse is, or how fast your reaction times are. The premise is simple: you use <a href="https://autoclickers.xyz/kohi-click-test/" target="_blank">kohi click tester</a> program to click your mouse over and over as fast as possible. The program then gives you a rating of how many times you can click in a set time, 1 minute is the most common, though you can also do it for 30 seconds, 1 hour, or however long you want. The higher the rating the better, though 10-20 is considered very well, so if you're not that quick you might want to consider using a better mouse or playing a different game.</p>
+
+<h2><strong>Jitter Clicking Test</strong></h2>
+
+<p>The jitter click test is a way to measure mouse sensitivity and polling rate in gaming mice. It is also a great way to find out if a mouse is capable of maintaining a stable rate of clicks, but drawback of this is it can <a href="https://blackbitz.net/how-is-technology-affecting-human-physiology/" target="_blank">affect human physiology</a> and harmful for brain too.. If it will &ldquo;jitter&rdquo;, which means that the cursor on your screen will move in fits and starts instead of moving smoothly. This is a common problem for low-quality gaming mice, so it&rsquo;s a good idea to perform this test before you buy a gaming mouse.</p>
+<p>&nbsp;</p>
